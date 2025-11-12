@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REST API e Integração com Java (Front-end | Back-end)</title>
+  <link rel="stylesheet" href="rest-api.css">
+</head>
+<body>
+
+  <header>
+    <h1>REST API e Integração com Java</h1>
+    <p><em>(Front-end e Back-end)</em></p>
+  </header>
+
+  <section id="rest">
+    <h2>1. O que é uma REST API?</h2>
+    <p>
+      REST (Representational State Transfer) é um estilo de arquitetura que define um conjunto de restrições
+      para criar serviços web. Uma <strong>API RESTful</strong> permite que aplicações comuniquem entre si
+      utilizando o protocolo <strong>HTTP</strong>, trocando dados em formatos como <strong>JSON</strong> ou <strong>XML</strong>.
+    </p>
+  </section>
+
+  <section id="principios">
+    <h2>2. Princípios Fundamentais do REST</h2>
+    <ul>
+      <li><strong>Cliente-Servidor:</strong> separação entre interface (front-end) e dados/lógica (back-end).</li>
+      <li><strong>Sem Estado:</strong> cada pedido HTTP é independente e contém toda a informação necessária.</li>
+      <li><strong>Cacheável:</strong> as respostas podem ser guardadas em cache para otimizar o desempenho.</li>
+      <li><strong>Interface Uniforme:</strong> utilização consistente de URIs e métodos HTTP.</li>
+      <li><strong>Sistema em Camadas:</strong> pode haver proxies, gateways e camadas de segurança entre cliente e servidor.</li>
+      <li><strong>Código sob demanda (opcional):</strong> o servidor pode enviar código executável para o cliente quando necessário.</li>
+    </ul>
+
+    <h3>Métodos HTTP mais comuns</h3>
+      <li><strong>GET: </strong>Obter um ou mais recursos.</li>
+      <li><strong>POST</strong>Criar um novo recurso</li>
+      <li><strong>PUT</strong>Atualizar um recurso existente</li>
+      <li><strong>DELETE</strong>Remover um recurso</li>
+  </section>
+
+  <section id="java-backend">
+    <h2>3. Integração com Java (Back-end)</h2>
+    <p>
+    O backend é a parte da aplicação responsável por processar a lógica, gerir os dados e responder aos pedidos do frontend. É normalmente desenvolvido em Java, usando frameworks como Spring Boot, e comunica através de endpoints REST. Quando recebe um pedido, o backend trata a informação, interage com a base de dados e devolve uma resposta em JSON.
+
+Principais pontos:
+
+<li>Desenvolvido em Java (ex.: Spring Boot).</li>
+<li>Gere a lógica de negócio e os dados.</li>
+<li>Comunica através de <strong>REST API.</strong></li>
+<li>Envia respostas estruturadas em <strong>JSON.</strong></li>
+  </section>
+
+  <section id="java-frontend">
+    <h2>4. Integração com Java (Front-end)</h2>
+    <p>
+      A integração entre um frontend em Java e uma REST API permite que a interface do utilizador comunique com o servidor através de pedidos HTTP (GET, POST, PUT, DELETE). O frontend envia os pedidos para os endpoints da API, que processa a informação e devolve respostas em JSON. Assim, o frontend apresenta os dados ao utilizador de forma dinâmica.
+
+Principais pontos:
+
+<li>Comunicação via <strong>HTTP</strong> e <strong>JSON.</strong></li>
+<li>A API gere a lógica e os dados.</li>
+<li>O frontend apenas mostra e recolhe informação.</li>
+<li>Garante separação entre interface e lógica do sistema.</li>
+    </p>
+  </section>
+
+  <section id="boas-praticas">
+    <h2>5. Boas Práticas e Segurança</h2>
+    <ul>
+      <li>Utilizar <strong>HTTPS</strong> para proteger os dados em trânsito.</li>
+      <li>Usar <strong>tokens JWT</strong> ou OAuth2 para autenticação e autorização.</li>
+      <li>Definir respostas consistentes (códigos de estado HTTP adequados, mensagens claras).</li>
+      <li>Validar todos os dados recebidos do cliente.</li>
+      <li>Documentar a API com <strong>OpenAPI/Swagger</strong>.</li>
+    </ul>
+  </section>
+
+  <p><a href="index.html">Voltar à página inicial</a></p>
+</body>
+</html>
